@@ -56,7 +56,7 @@ The best-performing model was selected at epoch 25 using early stopping.
 
 **Training and Validation Loss**
 
-![Multi-class Training Loss Curve](assets/multi_class_loss_curve.jpeg)
+![Multi-class Training Loss Curve](assets/multi_class_loss_curve.png)
 
 ### Binary Classification
 

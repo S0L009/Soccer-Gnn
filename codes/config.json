@@ -1,0 +1,25 @@
+{
+    "SEED" : 42,
+
+    "MODELS_PATH" : "../models/",
+
+    "RUN_NAME" : "EfficientNet_Attn_FC_V2",
+    "USE_WANDB" : true,
+
+    "DATASET_PATH": "../StatsBomb-Stuff/data-for-code-(GK_included)/",
+
+    "LOAD_CHECKPOINT" : false,
+    "CHECKPOINT_EPOCH": -1,
+
+    "NUM_WORKERS" : 4,
+    "PREFETCH_FACTOR" : 3,
+
+    "EPOCHS" : 30,
+    "BATCH_SIZE" : 32,
+    "VIRTUAL_BATCH_SIZE": 32,
+    "LEARNING_RATE" : 0.001,
+
+    "LR_SCHEDULER": "cosine_warm",
+
+    "SPECIFIC_FOLD_TO_RUN": -1
+}

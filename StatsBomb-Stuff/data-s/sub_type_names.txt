@@ -1,0 +1,28 @@
+[
+    'Shot Saved to Post',
+    'Foul Out',
+    'Dangerous Play',
+    'Interception', ✅
+    'Shot Saved Off Target',
+    'Shot Saved',
+    'Free Kick',
+    'Goal Kick',
+    'Smother',
+    'Handball',
+    'Penalty',
+    'Penalty Conceded',
+    'Open Play',
+    'Save',
+    'Collected',
+    'Kick Off',
+    'Tackle',
+    'Aerial Lost',
+    'Throw-in',
+    'Keeper Sweeper',
+    'Shot Faced',
+    'Dive',
+    'Punch',
+    'Corner',
+    'Recovery', ✅
+    'Goal Conceded'
+]

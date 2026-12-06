@@ -1,0 +1,35 @@
+[
+    'Carry',
+    'Pass', ✅
+    'Ball Receipt',
+    'Interception', ✅
+    'Referee Ball-Drop',
+    'Player On',
+    'Starting XI',
+    'Clearance', ✅
+    'Offside',
+    'Goal Keeper',
+    'Dispossessed',
+    'Foul Committed',
+    'Dribble', ✅
+    'Pressure',
+    'Injury Stoppage',
+    'Bad Behaviour',
+    'Block',
+    'Error',
+    'Foul Won',
+    'Shot', ✅
+    'Player Off',
+    'Miscontrol',
+    'Duel',
+    'Ball Recovery',
+    'Own Goal For',
+    '50/50',
+    'Substitution',
+    'Half Start',
+    'Shield',
+    'Dribbled Past',
+    'Own Goal Against',
+    'Half End',
+    'Tactical Shift'
+]
